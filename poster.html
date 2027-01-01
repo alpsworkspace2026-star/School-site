@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>പുതുവത്സരാശംസ പോസ്റ്റർ - എ.എൽ.പി.എസ്. മുണ്ടക്കുന്ന്</title>
+<!-- മലയാളം ഫോണ്ടുകൾ -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Malayalam:wght@400;600;700;800&family=Noto+Sans+Malayalam:wght@400;600;700;800&display=swap" rel="stylesheet">
+<!-- പോസ്റ്റർ ഡൗൺലോഡ് ചെയ്യാനുള്ള html2canvas -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+<style>
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+body {
+font-family: 'Noto Sans Malayalam', 'Anek Malayalam', sans-serif;
+background-color: #f0f2f5;
+color: #222;
+padding: 20px;
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 24px;
+}
+
+.app-title {
+text-align: center;
+color: #161d6f;
+font-size: 1.5rem;
+font-weight: 800;
+}
+
+.container {
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 30px;
+max-width: 1100px;
+width: 100%;
+}
+
+/* ഫോം ഭാഗം */
+.controls {
+background: #ffffff;
+padding: 24px;
+border-radius: 16px;
+box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+flex: 1;
+min-width: 300px;
+max-width: 440px;
+display: flex;
+flex-direction: column;
+gap: 16px;
+height: fit-content;
+}
+
+.form-group {
+display: flex;
+flex-direction: column;
+gap: 6px;
+}
+
+.form-group label {
+font-size: 0.92rem;
+font-weight: 700;
+color: #333;
+}
+
+.form-group input[type="text"],
+.form-group input[type="url"],
+.form-group input[type="file"],
+.form-group textarea {
+padding: 10px 12px;
+border: 1px solid #cbd5e1;
+border-radius: 8px;
+font-family: inherit;
+font-size: 0.95rem;
+outline: none;
+transition: border-color 0.2s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+border-color: #1a237e;
+}
+
+.form-group textarea {
+resize: vertical;
+min-height: 110px;
+line-height: 1.5;
+}
+
+.hint {
+font-size: 0.78rem;
+color: #64748b;
+}
+
+.download-btn {
+background: linear-gradient(135deg, #1a237e, #283593);
+color: #fff;
+border: none;
+padding: 14px;
+border-radius: 10px;
+font-family: inherit;
+font-size: 1rem;
+font-weight: 700;
+cursor: pointer;
+transition: transform 0.15s, opacity 0.2s;
+margin-top: 6px;
+}
+
+.download-btn:hover {
+opacity: 0.95;
+transform: translateY(-1px);
+}
+
+/* പോസ്റ്റർ പ്രിവ്യൂ ഭാഗം */
+.poster-wrapper {
+display: flex;
+justify-content: center;
+align-items: flex-start;
+}
+
+#poster {
+width: 500px;
+max-width: 100%;
+aspect-ratio: 3 / 4.2;
+background: linear-gradient(180deg, #192184 0%, #151b6b 45%, #0c103b 78%, #04040a 100%);
+padding: 36px 34px 28px 34px;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: space-between;
+text-align: center;
+color: #ffffff;
+box-shadow: 0 14px 40px rgba(0, 0, 0, 0.3);
+position: relative;
+overflow: hidden;
+}
+
+.poster-message {
+font-size: 13.5px;
+line-height: 1.65;
+font-weight: 600;
+text-align: justify;
+text-align-last: center;
+color: #f8fafc;
+margin-bottom: 18px;
+word-spacing: 0.5px;
+}
+
+.photo-frame {
+width: 250px;
+height: 250px;
+background-color: #1e293b;
+overflow: hidden;
+display: flex;
+align-items: center;
+justify-content: center;
+margin-bottom: 14px;
+box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
+
+.photo-frame img {
+width: 100%;
+height: 100%;
+object-fit: cover;
+object-position: center top;
+}
+
+.student-name {
+font-size: 32px;
+font-weight: 800;
+color: #ffffff;
+letter-spacing: 0.5px;
+margin-bottom: 16px;
+line-height: 1.2;
+}
+
+.wish-section {
+width: 100%;
+display: flex;
+flex-direction: column;
+align-items: center;
+margin-bottom: 18px;
+}
+
+.wish-prefix {
+align-self: flex-start;
+margin-left: 14px;
+font-size: 15px;
+font-weight: 700;
+color: #f1f5f9;
+margin-bottom: -2px;
+}
+
+.wish-main {
+font-size: 39px;
+font-weight: 800;
+color: #fce28b;
+letter-spacing: 0.5px;
+line-height: 1.15;
+}
+
+.footer-section {
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 2px;
+}
+
+.it-wing {
+font-size: 15px;
+font-weight: 800;
+color: #f7c948;
+letter-spacing: 1px;
+}
+
+.school-name {
+font-size: 23px;
+font-weight: 800;
+color: #f7c948;
+}
+
+@media (max-width: 540px) {
+#poster {
+width: 340px;
+padding: 24px 20px 20px 20px;
+}
+.poster-message {
+font-size: 9.5px;
+line-height: 1.55;
+margin-bottom: 12px;
+}
+.photo-frame {
+width: 165px;
+height: 165px;
+margin-bottom: 10px;
+}
+.student-name {
+font-size: 22px;
+margin-bottom: 10px;
+}
+.wish-prefix {
+font-size: 11px;
+margin-left: 8px;
+}
+.wish-main {
+font-size: 26px;
+}
+.it-wing {
+font-size: 11px;
+}
+.school-name {
+font-size: 16px;
+}
+}
+</style>
+</head>
+<body>
+
+<h1 class="app-title">പുതുവത്സരാശംസ പോസ്റ്റർ നിർമ്മാണം</h1>
+
+<div class="container">
+<!-- വിവരങ്ങൾ നൽകാനുള്ള ഭാഗം -->
+<div class="controls">
+<div class="form-group">
+<label for="nameInput">വിദ്യാർത്ഥിയുടെ പേര്</label>
+<input type="text" id="nameInput" value="അനസ്" placeholder="നിങ്ങളുടെ പേര് നൽകുക" />
+</div>
+
+<div class="form-group">
+<label for="ibbUrlInput">ImgBB ഇമേജ് ലിങ്ക് (URL)</label>
+<input type="url" id="ibbUrlInput" placeholder="https://ibb.co/HpRX0JjG" />
+<span class="hint">ImgBB-ൽ അപ്‌ലോഡ് ചെയ്ത Direct Link ഇവിടെ പേസ്റ്റ് ചെയ്യുക.</span>
+</div>
+
+<div class="form-group">
+<label for="fileInput">അല്ലെങ്കിൽ ഫോട്ടോ നേരിട്ട് തിരഞ്ഞെടുക്കുക</label>
+<input type="file" id="fileInput" accept="image/*" />
+</div>
+
+<div class="form-group">
+<label for="messageInput">ആശംസാ സന്ദേശം</label>
+<textarea id="messageInput">2026-ലെ മനോഹരമായ ഓർമ്മകളോടൊപ്പം പുതുവത്സരത്തെ വരവേൽക്കുന്ന ഈ വേളയിൽ, എന്റെ പ്രിയ സഹപാഠികൾക്ക് സൗഹൃദവും പഠനവിജയവും നിറഞ്ഞ ഒരു പുതിയ വർഷം ആശംസിക്കുന്നു. നമ്മുടെ വളർച്ചയ്ക്കായി നിരന്തരം സ്നേഹവും ത്യാഗവും നൽകുന്ന പ്രിയ രക്ഷിതാക്കൾക്ക് ആയുരാരോഗ്യവും സമാധാനവും നിറഞ്ഞ ദിനങ്ങൾ നേരുന്നു. ശരിയായ പാതയിലൂടെ ഞങ്ങളെ നയിക്കുകയും അറിവിന്റെ വെളിച്ചം പകരുകയും ചെയ്യുന്ന ആദരണീയരായ അധ്യാപകർക്ക് കൃതജ്ഞതയും എല്ലാവിധ നന്മകളും ആശംസിക്കുന്നു. കഴിഞ്ഞ വർഷത്തെ അനുഭവങ്ങളിൽ നിന്ന് പാഠങ്ങൾ ഉൾക്കൊണ്ട്, പരസ്പരം സഹായിച്ചും സ്നേഹിച്ചും മുന്നേറാൻ നമുക്ക് സാധിക്കട്ടെ. നമ്മുടെ സ്കൂളിനും സമൂഹത്തിനും അഭിമാനമായി മാറുന്ന, പ്രതീക്ഷകളും സന്തോഷവും നിറഞ്ഞ ഒരു പുതുവത്സരം എല്ലാവർക്കും ഉണ്ടാകട്ടെ!</textarea>
+</div>
+
+<button class="download-btn" onclick="downloadPoster()">പോസ്റ്റർ ഡൗൺലോഡ് ചെയ്യുക</button>
+</div>
+
+<!-- പോസ്റ്റർ പ്രിവ്യൂ -->
+<div class="poster-wrapper">
+<div id="poster">
+<p class="poster-message" id="posterMessage">
+2026-ലെ മനോഹരമായ ഓർമ്മകളോടൊപ്പം പുതുവത്സരത്തെ വരവേൽക്കുന്ന ഈ വേളയിൽ, എന്റെ പ്രിയ സഹപാഠികൾക്ക് സൗഹൃദവും പഠനവിജയവും നിറഞ്ഞ ഒരു പുതിയ വർഷം ആശംസിക്കുന്നു. നമ്മുടെ വളർച്ചയ്ക്കായി നിരന്തരം സ്നേഹവും ത്യാഗവും നൽകുന്ന പ്രിയ രക്ഷിതാക്കൾക്ക് ആയുരാരോഗ്യവും സമാധാനവും നിറഞ്ഞ ദിനങ്ങൾ നേരുന്നു. ശരിയായ പാതയിലൂടെ ഞങ്ങളെ നയിക്കുകയും അറിവിന്റെ വെളിച്ചം പകരുകയും ചെയ്യുന്ന ആദരണീയരായ അധ്യാപകർക്ക് കൃതജ്ഞതയും എല്ലാവിധ നന്മകളും ആശംസിക്കുന്നു. കഴിഞ്ഞ വർഷത്തെ അനുഭവങ്ങളിൽ നിന്ന് പാഠങ്ങൾ ഉൾക്കൊണ്ട്, പരസ്പരം സഹായിച്ചും സ്നേഹിച്ചും മുന്നേറാൻ നമുക്ക് സാധിക്കട്ടെ. നമ്മുടെ സ്കൂളിനും സമൂഹത്തിനും അഭിമാനമായി മാറുന്ന, പ്രതീക്ഷകളും സന്തോഷവും നിറഞ്ഞ ഒരു പുതുവത്സരം എല്ലാവർക്കും ഉണ്ടാകട്ടെ!
+</p>
+
+<div class="photo-frame">
+<img id="posterImg" src="https://i.ibb.co/placeholder.jpg" alt="Student Photo" crossorigin="anonymous" onerror="this.src='data:image/svg+xml;charset=UTF-8,%3Csvg xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22 width%3D%22300%22 height%3D%22300%22 viewBox%3D%220 0 300 300%22%3E%3Crect fill%3D%22%23283593%22 width%3D%22300%22 height%3D%22300%22%2F%3E%3Ctext fill%3D%22%23ffffff%22 font-family%3D%22sans-serif%22 font-size%3D%2218%22 x%3D%2250%25%22 y%3D%2250%25%22 text-anchor%3D%22middle%22 dy%3D%22.3em%22%3E%E0%B4%AB%E0%B5%8B%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B5%8B%20%E0%B4%9A%E0%B5%87%E0%B5%BC%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B5%81%E0%B4%95%3C%2Ftext%3E%3C%2Fsvg%3E';" />
+</div>
+
+<div class="student-name" id="posterName">അനസ്</div>
+
+<div class="wish-section">
+<span class="wish-prefix">ഏവർക്കും എന്റെ</span>
+<span class="wish-main">പുതുവത്സരാശംസകൾ</span>
+</div>
+
+<div class="footer-section">
+<div class="it-wing">IT WING</div>
+<div class="school-name">എ.എൽ.പി.എസ്. മുണ്ടക്കുന്ന്</div>
+</div>
+</div>
+</div>
+</div>
+
+<script>
+const nameInput = document.getElementById('nameInput');
+const ibbUrlInput = document.getElementById('ibbUrlInput');
+const fileInput = document.getElementById('fileInput');
+const messageInput = document.getElementById('messageInput');
+
+const posterName = document.getElementById('posterName');
+const posterImg = document.getElementById('posterImg');
+const posterMessage = document.getElementById('posterMessage');
+
+// പേര് മാറ്റുമ്പോൾ
+nameInput.addEventListener('input', () => {
+posterName.textContent = nameInput.value.trim() || 'നിങ്ങളുടെ പേര്';
+});
+
+// സന്ദേശം മാറ്റുമ്പോൾ
+messageInput.addEventListener('input', () => {
+posterMessage.textContent = messageInput.value;
+});
+
+// ImgBB ലിങ്ക് നൽകുമ്പോൾ
+ibbUrlInput.addEventListener('input', () => {
+const url = ibbUrlInput.value.trim();
+if (url) {
+posterImg.setAttribute('crossorigin', 'anonymous');
+posterImg.src = url;
+}
+});
+
+// ഫയൽ അപ്‌ലോഡ് ചെയ്യുമ്പോൾ
+fileInput.addEventListener('change', (e) => {
+const file = e.target.files[0];
+if (!file) return;
+const reader = new FileReader();
+reader.onload = (event) => {
+posterImg.removeAttribute('crossorigin');
+posterImg.src = event.target.result;
+};
+reader.readAsDataURL(file);
+});
+
+// പോസ്റ്റർ ഇമേജായി ഡൗൺലോഡ് ചെയ്യാൻ
+function downloadPoster() {
+const poster = document.getElementById('poster');
+html2canvas(poster, {
+scale: 3, // നല്ല ക്ലാരിറ്റിക്ക്
+useCORS: true,
+allowTaint: false,
+backgroundColor: null
+}).then((canvas) => {
+const link = document.createElement('a');
+const safeName = (nameInput.value.trim() || 'student').replace(/\s+/g, '_');
+link.download = NewYear_Wish_${safeName}.png;
+link.href = canvas.toDataURL('image/png');
+link.click();
+}).catch((err) => {
+alert('ImgBB ലിങ്ക് ഡൗൺലോഡ് ചെയ്യാൻ തടസ്സം നേരിട്ടാൽ, ദയവായി ഫോട്ടോ നേരിട്ട് അപ്‌ലോഡ് ചെയ്ത് ശ്രമിക്കുക.');
+console.error(err);
+});
+}
+</script>
+
+</body>
+</html>
