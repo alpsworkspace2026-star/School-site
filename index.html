@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>എ.എൽ.പി.എസ്. മുണ്ടക്കുന്ന് | A.L.P.S. Mundakkunnu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Anek+Malayalam:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+:root {
+--primary: #0f5132;
+--primary-light: #198754;
+--accent: #e9b949;
+--bg: #f6f8f7;
+--card: #ffffff;
+--text: #1c2420;
+--muted: #526058;
+--border: #dce4df;
+--radius: 14px;
+--shadow: 0 6px 20px rgba(15, 81, 50, 0.08);
+}
+
+* {
+box-sizing: border-box;
+margin: 0;
+padding: 0;
+}
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+font-family: "Anek Malayalam", sans-serif;
+background-color: var(--bg);
+color: var(--text);
+line-height: 1.65;
+}
+
+a {
+color: inherit;
+text-decoration: none;
+}
+
+.container {
+width: min(1100px, 92%);
+margin: 0 auto;
+}
+
+/* Header / Navbar */
+header {
+position: sticky;
+top: 0;
+z-index: 100;
+background: rgba(255, 255, 255, 0.96);
+backdrop-filter: blur(8px);
+border-bottom: 1px solid var(--border);
+}
+
+.nav {
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 0.85rem 0;
+gap: 1rem;
+}
+
+.brand {
+display: flex;
+align-items: center;
+gap: 0.65rem;
+font-weight: 700;
+font-size: 1.15rem;
+color: var(--primary);
+}
+
+.brand-badge {
+width: 38px;
+height: 38px;
+border-radius: 10px;
+background: var(--primary);
+color: #fff;
+display: grid;
+place-items: center;
+font-weight: 800;
+font-size: 0.95rem;
+flex-shrink: 0;
+}
+
+.nav-links {
+display: flex;
+align-items: center;
+gap: 1.2rem;
+font-weight: 500;
+font-size: 0.98rem;
+color: var(--muted);
+}
+
+.nav-links a:hover {
+color: var(--primary);
+}
+
+.nav-cta {
+background: var(--primary);
+color: #fff !important;
+padding: 0.45rem 0.95rem;
+border-radius: 999px;
+font-weight: 600;
+transition: background 0.2s ease;
+}
+
+.nav-cta:hover {
+background: var(--primary-light);
+}
+
+/* Hero */
+.hero {
+background: linear-gradient(135deg, #0b3b24 0%, #0f5132 58%, #166e45 100%);
+color: #fff;
+padding: 4.5rem 0 4rem;
+text-align: center;
+}
+
+.hero-tag {
+display: inline-block;
+background: rgba(233, 185, 73, 0.2);
+color: #ffe299;
+border: 1px solid rgba(233, 185, 73, 0.45);
+padding: 0.3rem 0.9rem;
+border-radius: 999px;
+font-size: 0.9rem;
+font-weight: 600;
+margin-bottom: 1.2rem;
+}
+
+.hero h1 {
+font-size: clamp(2rem, 5vw, 3.1rem);
+font-weight: 800;
+line-height: 1.2;
+margin-bottom: 0.85rem;
+}
+
+.hero p {
+max-width: 680px;
+margin: 0 auto 2rem;
+font-size: 1.08rem;
+color: #e6f2ec;
+}
+
+.hero-actions {
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 0.85rem;
+}
+
+.btn {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+gap: 0.45rem;
+padding: 0.78rem 1.45rem;
+border-radius: 10px;
+font-weight: 700;
+font-size: 1rem;
+transition: transform 0.15s ease, background 0.2s ease;
+}
+
+.btn:hover {
+transform: translateY(-2px);
+}
+
+.btn-accent {
+background: var(--accent);
+color: #1c2420;
+}
+
+.btn-outline {
+background: rgba(255, 255, 255, 0.12);
+color: #fff;
+border: 1px solid rgba(255, 255, 255, 0.45);
+}
+
+/* Sections */
+section {
+padding: 3.5rem 0;
+}
+
+.section-head {
+margin-bottom: 1.8rem;
+}
+
+.section-head h2 {
+font-size: 1.75rem;
+font-weight: 800;
+color: var(--primary);
+margin-bottom: 0.3rem;
+}
+
+.section-head p {
+color: var(--muted);
+font-size: 1rem;
+}
+
+/* Notice Board */
+.notice-list {
+display: grid;
+gap: 1rem;
+}
+
+.notice-card {
+background: var(--card);
+border: 1px solid var(--border);
+border-left: 5px solid var(--primary-light);
+border-radius: var(--radius);
+padding: 1.15rem 1.35rem;
+box-shadow: var(--shadow);
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+align-items: center;
+gap: 0.75rem;
+}
+
+.notice-card h3 {
+font-size: 1.12rem;
+font-weight: 700;
+margin-bottom: 0.2rem;
+}
+
+.notice-card p {
+font-size: 0.96rem;
+color: var(--muted);
+}
+
+.notice-date {
+background: #e9f4ee;
+color: var(--primary);
+font-weight: 700;
+font-size: 0.88rem;
+padding: 0.3rem 0.8rem;
+border-radius: 999px;
+white-space: nowrap;
+}
+
+/* Clubs Grid */
+.grid-3 {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+gap: 1.25rem;
+}
+
+.card {
+background: var(--card);
+border: 1px solid var(--border);
+border-radius: var(--radius);
+padding: 1.45rem;
+box-shadow: var(--shadow);
+display: flex;
+flex-direction: column;
+gap: 0.6rem;
+}
+
+.card-icon {
+width: 46px;
+height: 46px;
+border-radius: 12px;
+background: #e9f4ee;
+color: var(--primary);
+display: grid;
+place-items: center;
+font-size: 1.4rem;
+}
+
+.card h3 {
+font-size: 1.2rem;
+font-weight: 700;
+color: var(--primary);
+}
+
+.card p {
+color: var(--muted);
+font-size: 0.96rem;
+}
+
+/* Poster Maker Banner */
+.poster-banner {
+background: #fff;
+border: 1px solid var(--border);
+border-radius: var(--radius);
+padding: 2rem;
+box-shadow: var(--shadow);
+display: flex;
+flex-wrap: wrap;
+align-items: center;
+justify-content: space-between;
+gap: 1.5rem;
+}
+
+.poster-banner h2 {
+font-size: 1.5rem;
+color: var(--primary);
+margin-bottom: 0.35rem;
+}
+
+.poster-banner p {
+color: var(--muted);
+max-width: 600px;
+}
+
+/* Footer */
+footer {
+background: #102a1d;
+color: #d7e5dd;
+padding: 2.5rem 0;
+margin-top: 2rem;
+}
+
+.footer-grid {
+display: flex;
+flex-wrap: wrap;
+justify-content: space-between;
+gap: 1.5rem;
+}
+
+.footer-title {
+color: #fff;
+font-weight: 700;
+font-size: 1.15rem;
+margin-bottom: 0.4rem;
+}
+
+.footer-bottom {
+margin-top: 1.5rem;
+padding-top: 1rem;
+border-top: 1px solid rgba(255, 255, 255, 0.14);
+font-size: 0.9rem;
+color: #a9c0b3;
+text-align: center;
+}
+
+@media (max-width: 720px) {
+.nav-links {
+display: none;
+}
+.hero {
+padding: 3.5rem 0 3rem;
+}
+.poster-banner {
+padding: 1.4rem;
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="container nav">
+<a href="#home" class="brand">
+<span class="brand-badge">AL</span>
+<span>എ.എൽ.പി.എസ്. മുണ്ടക്കുന്ന്</span>
+</a>
+<nav class="nav-links">
+<a href="#home">ഹോം</a>
+<a href="#notices">അറിയിപ്പുകൾ</a>
+<a href="#clubs">ക്ലബ്ബുകൾ</a>
+<a href="#contact">ബന്ധപ്പെടുക</a>
+<a href="poster.html" class="nav-cta">പോസ്റ്റർ മേക്കർ</a>
+</nav>
+</div>
+</header>
+
+<main id="home">
+<section class="hero">
+<div class="container">
+<span class="hero-tag">എടത്തനാട്ടുകര • മുണ്ടക്കുന്ന്</span>
+<h1>എ.എൽ.പി.എസ്. മുണ്ടക്കുന്ന്</h1>
+<p>അറിവും മൂല്യങ്ങളും കലകളും ചേർന്ന് വളരുന്ന മികച്ച പഠനാന്തരീക്ഷം. സ്കൂളിലെ ഏറ്റവും പുതിയ അറിയിപ്പുകളും ക്ലബ്ബ് പ്രവർത്തനങ്ങളും ഇവിടെ ലഭ്യമാണ്.</p>
+<div class="hero-actions">
+<a href="#notices" class="btn btn-accent">പുതിയ അറിയിപ്പുകൾ</a>
+<a href="poster.html" class="btn btn-outline">പോസ്റ്റർ തയ്യാറാക്കുക →</a>
+</div>
+</div>
+</section>
+
+<section id="notices">
+<div class="container">
+<div class="section-head">
+<h2>നോട്ടീസ് ബോർഡ്</h2>
+<p>സ്കൂളിലെ സമീപകാല പരിപാടികളും പ്രധാന അറിയിപ്പുകളും</p>
+</div>
+
+<div class="notice-list">
+<article class="notice-card">
+<div>
+<h3>പുതുവത്സര ആശംസകൾ & പോസ്റ്റർ നിർമ്മാണം</h3>
+<p>വിദ്യാർത്ഥികൾക്ക് സ്വന്തം പേരും ഫോട്ടോയും ചേർത്ത് പുതുവത്സര ആശംസാ പോസ്റ്ററുകൾ തയ്യാറാക്കി പങ്കിടാം.</p>
+</div>
+<span class="notice-date">ജനുവരി 2027</span>
+</article>
+
+<article class="notice-card">
+<div>
+<h3>ഒരു ദിനം ഒരറിവ് – അലിഫ് അറബിക് ക്ലബ്ബ്</h3>
+<p>വിദ്യാർത്ഥികളുടെ അറിവും ഭാഷാശേഷിയും വളർത്തുന്ന ദൈനംദിന ക്വിസ് സംരംഭം തുടരുന്നു.</p>
+</div>
+<span class="notice-date">തുടരുന്നു</span>
+</article>
+
+<article class="notice-card">
+<div>
+<h3>അഡ്മിഷൻ & ഓഫീസ് സമയം</h3>
+<p>പ്രവേശന സംബന്ധമായ വിവരങ്ങൾക്ക് പ്രവൃത്തി ദിവസങ്ങളിൽ രാവിലെ 9:30 മുതൽ വൈകുന്നേരം 3:30 വരെ ഓഫീസുമായി ബന്ധപ്പെടുക.</p>
+</div>
+<span class="notice-date">പൊതു അറിയിപ്പ്</span>
+</article>
+</div>
+</div>
+</section>
+
+<section id="clubs">
+<div class="container">
+<div class="section-head">
+<h2>ക്ലബ്ബുകളും പ്രവർത്തനങ്ങളും</h2>
+<p>പാഠ്യേതര മികവുകൾക്കായുള്ള സ്കൂൾ ക്ലബ്ബുകൾ</p>
+</div>
+
+<div class="grid-3">
+<article class="card">
+<div class="card-icon">📖</div>
+<h3>അലിഫ് അറബിക് ക്ലബ്ബ്</h3>
+<p>അറബി ഭാഷാ പഠനവും 'ഒരു ദിനം ഒരറിവ്' പോലുള്ള ദൈനംദിന ക്വിസ് മത്സരങ്ങളും സംഘടിപ്പിക്കുന്നു.</p>
+</article>
+
+<article class="card">
+<div class="card-icon">🏥</div>
+<h3>ഹെൽത്ത് ക്ലബ്ബ്</h3>
+<p>വിദ്യാർത്ഥികളുടെ ആരോഗ്യം, ശുചിത്വം, ബോധവൽക്കരണ പരിപാടികൾ എന്നിവയ്ക്ക് നേതൃത്വം നൽകുന്നു.</p>
+</article>
+
+<article class="card">
+<div class="card-icon">💻</div>
+<h3>ഐടി വിംഗ് (IT Wing)</h3>
+<p>ഡിജിറ്റൽ പോസ്റ്ററുകൾ, ഓൺലൈൻ ക്വിസുകൾ, സ്കൂൾ വെബ്സൈറ്റ് സേവനങ്ങൾ എന്നിവ ഏകോപിപ്പിക്കുന്നു.</p>
+</article>
+</div>
+</div>
+</section>
+
+<section>
+<div class="container">
+<div class="poster-banner">
+<div>
+<h2>സ്കൂൾ പോസ്റ്റർ മേക്കർ</h2>
+<p>പരിപാടികൾക്കും വിജയികൾക്കും ആശംസകൾക്കും വേണ്ടിയുള്ള മനോഹരമായ മലയാളം പോസ്റ്ററുകൾ നിമിഷങ്ങൾക്കകം തയ്യാറാക്കി ഡൗൺലോഡ് ചെയ്യൂ.</p>
+</div>
+<a href="poster.html" class="btn btn-accent" style="background: var(--primary); color: #fff;">പോസ്റ്റർ മേക്കർ തുറക്കുക</a>
+</div>
+</div>
+</section>
+</main>
+
+<footer id="contact">
+<div class="container">
+<div class="footer-grid">
+<div>
+<div class="footer-title">എ.എൽ.പി.എസ്. മുണ്ടക്കുന്ന്</div>
+<p>മുണ്ടക്കുന്ന്, എടത്തനാട്ടുകര, പാലക്കാട് ജില്ല, കേരളം</p>
+</div>
+<div>
+<div class="footer-title">ഓഫീസ് സമയം</div>
+<p>തിങ്കൾ – വെള്ളി: 9:30 AM – 3:30 PM</p>
+</div>
+<div>
+<div class="footer-title">ദ്രുത ലിങ്കുകൾ</div>
+<p><a href="poster.html">പോസ്റ്റർ മേക്കർ</a> • <a href="#notices">അറിയിപ്പുകൾ</a></p>
+</div>
+</div>
+<div class="footer-bottom">
+© 2027 എ.എൽ.പി.എസ്. മുണ്ടക്കുന്ന് • IT Wing
+</div>
+</div>
+</footer>
+
+</body>
+</html>
